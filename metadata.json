@@ -1,0 +1,5 @@
+{
+  "name": "LyricalGenie",
+  "description": "音楽ファイルをアップロードして、AIを使って瞬時に同期されたLRC歌詞ファイルを生成します。",
+  "requestFramePermissions": []
+}
